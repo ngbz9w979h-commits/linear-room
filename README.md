@@ -15,7 +15,7 @@ Les installateurs sont dans [**Releases**](../../releases/latest) :
 | Windows 10 et 11 (64 bits) | `Linear-Room-…-win-x64.exe` |
 | Linux (64 bits) | `Linear-Room-…-linux-x86_64.AppImage` |
 
-L'app iPhone (le micro sans fil du logiciel) arrive bientôt sur l'App Store.
+L'app iPhone (le micro sans fil du logiciel) est sur l'App Store, gratuite : [Linear Room sur l'App Store](https://apps.apple.com/app/linear-room/id6823024995).
 
 - **macOS** : ouvre le fichier `.dmg` et glisse Linear Room dans le dossier Applications. Le logiciel est signé et validé par Apple.
 - **Windows** : au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur ». Clique sur « Informations complémentaires », puis « Exécuter quand même ».
